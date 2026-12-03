@@ -1,0 +1,17 @@
+name = "r3pro-social-api"
+main = "worker.js"
+compatibility_date = "2026-12-03"
+
+[[kv_namespaces]]
+binding = "R3PRO_KV"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
+
+[vars]
+APP_ORIGIN = "https://USERNAME.github.io"
+APP_URL = "https://USERNAME.github.io/navEU5/"
+WORKER_ORIGIN = "https://YOUR-WORKER.workers.dev"
+GEMINI_MODEL = "gemini-2.5-flash"
+# Add provider redirect URLs as Worker vars (exact registered URLs):
+# META_REDIRECT_URI = "https://YOUR-WORKER.workers.dev/auth/instagram/callback"
+# TIKTOK_REDIRECT_URI = "https://YOUR-WORKER.workers.dev/auth/tiktok/callback"
+# GOOGLE_REDIRECT_URI = "https://YOUR-WORKER.workers.dev/auth/google/callback"

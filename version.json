@@ -1,0 +1,6 @@
+{
+  "version": "4.3.0",
+  "releaseDate": "2026-12-03",
+  "notes": "R3PRO INFINITY V4.3.0: Social & AI Hub UI, secure OAuth backend integration for Instagram/TikTok/Google and Gemini API proxy. Requires user-configured Cloudflare Worker and provider credentials.",
+  "url": "./"
+}
